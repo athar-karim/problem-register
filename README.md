@@ -34,6 +34,17 @@ A department's problems usually live in people's heads and in chat threads, get 
 
 **Screens in the Demo:** Summary · Register · Review Agenda · About
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Open Problems** | Problems not yet closed, overall and by severity and age. |
+| **Open High-Severity Problems** | Open problems marked high severity, walked oldest first in the review agenda. |
+| **Average Age** | The average age of open problems since they were identified. |
+| **Opened and Closed in the Last 30 Days** | Problems opened and problems closed over the last 30 days, with opened and closed by month. |
+| **Closed but Likely to Recur** | Closed problems flagged as likely to come back. |
+| **Procedures Written** | Problems whose fix was written into a procedure. |
+
 ## How It Works
 
 ```text
